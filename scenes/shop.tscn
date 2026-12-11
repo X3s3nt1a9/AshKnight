@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/shop.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/merchant.png" id="2"]
+
+[node name="Shop" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Merchant" type="Sprite2D" parent="."]
+scale = Vector2(3, 3)
+texture = ExtResource("2")
+position = Vector2(480, 170)

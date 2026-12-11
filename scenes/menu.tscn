@@ -1,0 +1,111 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/menu.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/knight0.png" id="2"]
+[ext_resource type="Texture2D" path="res://art/skel0.png" id="3"]
+[ext_resource type="Texture2D" path="res://art/mage0.png" id="4"]
+[ext_resource type="Texture2D" path="res://art/king0.png" id="5"]
+
+[node name="Menu" type="Control"]
+script = ExtResource("1")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Bg" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07, 0.05, 0.09, 1)
+
+[node name="Center" type="CenterContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Page" type="VBoxContainer" parent="Center"]
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="Center/Page"]
+text = "ПЕПЕЛЬНЫЙ РЫЦАРЬ"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0.96, 0.83, 0.4, 1)
+
+[node name="Perks" type="Label" parent="Center/Page"]
+visible = false
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.6, 0.82, 1, 1)
+
+[node name="Heroes" type="HBoxContainer" parent="Center/Page"]
+alignment = 1
+theme_override_constants/separation = 12
+
+[node name="Hero0" type="TextureRect" parent="Center/Page/Heroes"]
+custom_minimum_size = Vector2(72, 72)
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Hero1" type="TextureRect" parent="Center/Page/Heroes"]
+custom_minimum_size = Vector2(72, 72)
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Hero2" type="TextureRect" parent="Center/Page/Heroes"]
+custom_minimum_size = Vector2(72, 72)
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Hero3" type="TextureRect" parent="Center/Page/Heroes"]
+custom_minimum_size = Vector2(72, 72)
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Help" type="GridContainer" parent="Center/Page"]
+visible = false
+columns = 2
+theme_override_constants/h_separation = 28
+theme_override_constants/v_separation = 8
+
+[node name="Buttons" type="VBoxContainer" parent="Center/Page"]
+theme_override_constants/separation = 10
+
+[node name="Start" type="Button" parent="Center/Page/Buttons"]
+custom_minimum_size = Vector2(320, 48)
+text = "Начать игру"
+
+[node name="Resume" type="Button" parent="Center/Page/Buttons"]
+custom_minimum_size = Vector2(320, 48)
+text = "Продолжить"
+
+[node name="Controls" type="Button" parent="Center/Page/Buttons"]
+custom_minimum_size = Vector2(320, 48)
+text = "Управление"
+
+[node name="ToMenu" type="Button" parent="Center/Page/Buttons"]
+custom_minimum_size = Vector2(320, 48)
+text = "В главное меню"
+
+[node name="Quit" type="Button" parent="Center/Page/Buttons"]
+custom_minimum_size = Vector2(320, 48)
+text = "Выход"
+
+[node name="Back" type="Button" parent="Center/Page/Buttons"]
+custom_minimum_size = Vector2(320, 48)
+text = "Назад"
+
+[node name="Version" type="Label" parent="Center/Page"]
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.49, 0.52, 0.56, 1)
